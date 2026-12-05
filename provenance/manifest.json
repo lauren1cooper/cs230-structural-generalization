@@ -1,0 +1,2843 @@
+{
+  "date": "2026-12-04",
+  "source_remote": "https://github.com/lauren1cooper/cs230_adaptive_planning.git",
+  "source_revisions": {
+    "active": "b6855b6de74d3b113d76e7b0b8d2d5b92c3a23b6",
+    "original_planar": "80a54f06bc4b2da60dd86589c057511d584eb752"
+  },
+  "scope": "Curated report sources and lossless archived figure-input subsets. No checkpoints, full raw archive, or private notes.",
+  "files": [
+    {
+      "destination": "experiments/action_map_planner/evaluate.py",
+      "source_checkout": "active",
+      "source": "experiments/action_map_planner/evaluate.py",
+      "source_sha256": "7758d1c0585b63c52faa534b3af735e36ed5502f48ab4e1f3cdcc82e7db3a6dc",
+      "packaged_sha256": "8149b3461d4c4eec980498599f8ab392f1c7b602710c1b8e336fdaaed8dd641a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/action_map_transfer/evaluate_map.py",
+      "source_checkout": "active",
+      "source": "experiments/action_map_transfer/evaluate_map.py",
+      "source_sha256": "7e69badfdb890eab9deb03c44c6c84a164d9cc8345dcf0e542fa03489b1d9bd9",
+      "packaged_sha256": "b501011e5e8845dc07507df9a1b70ef1b6c44272b456a8642c1d5b4c201f71a7",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/action_map_transfer/learner.py",
+      "source_checkout": "active",
+      "source": "experiments/action_map_transfer/learner.py",
+      "source_sha256": "314491a2b7596d3dd6070ecc8af981e11d7b5d7a94dd11ffbf9819912424c46f",
+      "packaged_sha256": "5aacbe4428732676998b5abffc7524aaf76379c7ccd87e99e7c2546a533e8e37",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/action_map_transfer/study_data.py",
+      "source_checkout": "active",
+      "source": "experiments/action_map_transfer/study_data.py",
+      "source_sha256": "ad58f5a112539c9728f32c5b714827167de71d41009399135837e11c48568ebe",
+      "packaged_sha256": "a9e3907c42cfe9f9ad2fcde306f24b7c0861b91c3aef420802dd50e26f931edd",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/action_map_transfer/summarize_map.py",
+      "source_checkout": "active",
+      "source": "experiments/action_map_transfer/summarize_map.py",
+      "source_sha256": "153d522a080a43867d998ac0e237887221077ac9fc7768003581112a7159b153",
+      "packaged_sha256": "04545b2f722e7cf8ef5b52db4f1f7b3c943e12b447b414668fda0bd567fd99d9",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/brake_target_learning/learn.py",
+      "source_checkout": "active",
+      "source": "experiments/brake_target_learning/learn.py",
+      "source_sha256": "a670beba99aa9df92699e366219c3c2f59e97e209b40c8909ea2cbefc5eb29ae",
+      "packaged_sha256": "314e49c4b5e6ced8f82f4f891a91d0a251a989f865d8ba7f84e9c292f1c1239b",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/brake_ten_reach/evaluate.py",
+      "source_checkout": "active",
+      "source": "experiments/brake_ten_reach/evaluate.py",
+      "source_sha256": "e0925577f9a37edf1aeed675551b2c3ce93681a31c905d79b3b765f8f76f43ff",
+      "packaged_sha256": "358d54ffffdea4adfc22c8fd84cc88b304d9feef93d3693943f01243e0b4a722",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/brake_ten_reach/panel.py",
+      "source_checkout": "active",
+      "source": "experiments/brake_ten_reach/panel.py",
+      "source_sha256": "422dad469c4b14becaf955e4bcc1619a83de004d0bcd983061555eeaf1521b69",
+      "packaged_sha256": "4faf6d6409028641fe61838800642abca8064cd2876e6070e40203c5aa33d65a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/brake_transfer_screen/physics.py",
+      "source_checkout": "active",
+      "source": "experiments/brake_transfer_screen/physics.py",
+      "source_sha256": "8496cafe7cdb386322fb6d999d6bf5bdc1065a87b5345db519b6179959d1fbe8",
+      "packaged_sha256": "a466942a3e2974bfd10e3063226db8dc7e02a8d0d60a3868de3efd29eb90d1e8",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/brake_transfer_screen/screen.py",
+      "source_checkout": "active",
+      "source": "experiments/brake_transfer_screen/screen.py",
+      "source_sha256": "308c4a809f31d89941ceb1142b3186377797a97e3c0eb98647d0dac0fc89ce7d",
+      "packaged_sha256": "efd17572c0d8d4f2b468f0c44c65b20a11ea5503dbce96599c95bf05c5a470ec",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/interception_transfer/reliability.py",
+      "source_checkout": "active",
+      "source": "experiments/interception_transfer/reliability.py",
+      "source_sha256": "11e03d0b8be336b662d8e9dbcc3774183ecf3c95165b827abe950e451fc563d3",
+      "packaged_sha256": "cdbea683d342e3ca304a3e1310c7099601dafe11b84839af4c87f8e2a4e5aa24",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/physical_rule_screen/analyze.py",
+      "source_checkout": "active",
+      "source": "experiments/physical_rule_screen/analyze.py",
+      "source_sha256": "a80891ea078593ef73e26b4ef27acdf30606fa7d370f74654ca566d9d0b0784a",
+      "packaged_sha256": "6bb645e8b451fb6a7c70e2027ee410460017a5c0db0392d8c2a064429e2f715f",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/physical_rule_screen/compare.py",
+      "source_checkout": "active",
+      "source": "experiments/physical_rule_screen/compare.py",
+      "source_sha256": "ba4301483a17dff68e6e2c8102b21adf4128fca6daa81a8150422a9c01ca1fe2",
+      "packaged_sha256": "62079a4abe50bb2fbb045514989f76f535185a7afb047a073bd502d3d9e71a65",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/physical_rule_screen/worlds.py",
+      "source_checkout": "active",
+      "source": "experiments/physical_rule_screen/worlds.py",
+      "source_sha256": "3e32321d246a2315a716b446603b9d28da190c72ffc35afc94ef6f84932b7f69",
+      "packaged_sha256": "f33ad311babcb38fcbd8d78f6bd6a272a81a1b9784ee88bf2e66b949e233ea78",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_reliability/evaluate.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/evaluate.py",
+      "source_sha256": "0680275a0f4fa122e045499a1fc1b54861d5e7db333cb65bb5d51b31988d4846",
+      "packaged_sha256": "0680275a0f4fa122e045499a1fc1b54861d5e7db333cb65bb5d51b31988d4846",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_reliability/train.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/train.py",
+      "source_sha256": "550ae5aa1b8095d86a1f5443912f59316edfec76cba474b1b849105cac6e793c",
+      "packaged_sha256": "550ae5aa1b8095d86a1f5443912f59316edfec76cba474b1b849105cac6e793c",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_structure/evaluate.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_structure/evaluate.py",
+      "source_sha256": "38d27faf79810e82a4920be4a8c00bb0a8cbdc18d457fcda3f2d03b54c833fb9",
+      "packaged_sha256": "bef4c2c580f43688b41cae2a61460f272e3a84e6204ec8d407a223dd4367be42",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_structure/fit.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_structure/fit.py",
+      "source_sha256": "480a7c558568fe16bc633c56bdf580ebbc5dd747d3376c6129aa210a720383f9",
+      "packaged_sha256": "f19a1591e19dec5883aec38d469f9e1471c44549a0ef17b8e4baca5db4f0c90c",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_structure/learner.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_structure/learner.py",
+      "source_sha256": "288d80920cd8a19c5a2c9c2e4e861dfd720f79bd50d1055feb8d4b7fd3201170",
+      "packaged_sha256": "449356ea6b77c157e6f5360d06672fd1ee703d036a572ae0156decd83752515e",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_structure/physics.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_structure/physics.py",
+      "source_sha256": "5583d8d3e97ab67718edac4865c6b5b018dab80cf3297a21b1c222b84b332c10",
+      "packaged_sha256": "c590ee88252b748ec616091179629f6e4a6f50ed1f8cced567a784ef04ecd4a1",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_transfer/evaluation.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_transfer/evaluation.py",
+      "source_sha256": "21f595254c5f285b294d9a3a8607bfdf6363388885f99673705d72f75b872383",
+      "packaged_sha256": "21f595254c5f285b294d9a3a8607bfdf6363388885f99673705d72f75b872383",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_transfer/training.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_transfer/training.py",
+      "source_sha256": "b055cdbb31f4f4c5c44315ac71c65f56e6d1e314a0c5d95592badf4e781fec1b",
+      "packaged_sha256": "b055cdbb31f4f4c5c44315ac71c65f56e6d1e314a0c5d95592badf4e781fec1b",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/reach3d_transfer/worlds.py",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_transfer/worlds.py",
+      "source_sha256": "3cc52f389eee93a81c1673145cfca68ddc0f5281e8a7c7b807c4d14bba969df7",
+      "packaged_sha256": "3cc52f389eee93a81c1673145cfca68ddc0f5281e8a7c7b807c4d14bba969df7",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/spatial_shear/models.py",
+      "source_checkout": "active",
+      "source": "experiments/spatial_shear/models.py",
+      "source_sha256": "e3521ffa26d258382a1296258cb5de46144b202d05fffb4ece064fdb675b7025",
+      "packaged_sha256": "d31cc3df1f2b7fd1a8f3ce87f8542c9db614d2770942c7772f04177e305dbc9c",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/command_transition.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/command_transition.py",
+      "source_sha256": "e75071b9bcdf1ee9fceb493f53180fe56da5d24c82247b803e8667352d5a197c",
+      "packaged_sha256": "e75071b9bcdf1ee9fceb493f53180fe56da5d24c82247b803e8667352d5a197c",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/decision_panels.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/decision_panels.py",
+      "source_sha256": "ee86e3e3fe8294187bfbeab02d03d34787ff369ec16de53da29dfb30863a4047",
+      "packaged_sha256": "ee86e3e3fe8294187bfbeab02d03d34787ff369ec16de53da29dfb30863a4047",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/corpus.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/corpus.py",
+      "source_sha256": "bd0f334ebc0f4467d6204a15c32791de270ececea70ccf897186fd6fc23445a5",
+      "packaged_sha256": "e379a123a63f00b94487ddc28e2742b50588d4fd9a0b90b0bf91b614b8a0c01a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/analyze_novel.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/analyze_novel.py",
+      "source_sha256": "6dee0b3250f11a4235236d884149d09a7f2e77ba0f00fb581a12ddef19b15f13",
+      "packaged_sha256": "7d82286f492afd38ee756da3e968c9fa08bb4d26802527fe94440a9dae73a152",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/complex_results.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/complex_results.py",
+      "source_sha256": "86e856f66070b346550d3ae4e00ce0ebf17c92c2f20c8fe0bd8dd1640798b951",
+      "packaged_sha256": "48a1574638844ddd2e5a9db1340bba8950317b61cddf7771fc7e5f149692ea0d",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/data.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/data.py",
+      "source_sha256": "5417cf6260a74c870189d2f6a7d6b6ca919e9c60a7fa935e5768aac1cda2a438",
+      "packaged_sha256": "b8f201877f988799af777f9d0dbf495a856f6e0fd3c62260cd1a5b4e5ee5d8bb",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/diversity.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/diversity.py",
+      "source_sha256": "e4e1b9e08f7b016c3cc9cadf1652e6fb7434c33193c65149d617bdfb2b5ed576",
+      "packaged_sha256": "dc2f9596aa3391ea8e81db69c426317f7cd2e4818d8c2143c97c1b6ca164a9be",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/episodes.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/episodes.py",
+      "source_sha256": "bf448e0427b100b06d2c17155444e41dd680c124bb26b8898bc03e772493bafa",
+      "packaged_sha256": "00244c4820f133a12d6fa44830d4085a550fd9ba130aac786498ad3eb2652666",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/gp_maps.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/gp_maps.py",
+      "source_sha256": "48d7fb924a3c31f338e9333ec9bff89fafde3b621e4181d7be4895c731df7723",
+      "packaged_sha256": "87aca6a5d9e2e0724882eb5fdf0b460d0cb88cb5b3c35a1b6db3c07c595797a5",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/maps.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/maps.py",
+      "source_sha256": "a99a1d0ca1c4bb6d53fcd8ea55d3ac034b7b4715db7ca19363d5d9f00dcc96e6",
+      "packaged_sha256": "800de8a20474f7ac1defcd237ade0be6aeafee1c999e6b089d9cd836a9756e4a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/moment_complexity.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/moment_complexity.py",
+      "source_sha256": "4646a4fa2a581cfb5b74284466bca2ca3ceaaf8051b05dbba09f6c506c733966",
+      "packaged_sha256": "afa4e27479c13527451baf4afc735c0f4fe5daff9d38a9f1c604f12c2b125e64",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/novelty.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/novelty.py",
+      "source_sha256": "2041ab482edfb4f3854fc1fd611f63aca5df31a83f33c6e29fdf2b6575e93403",
+      "packaged_sha256": "82879279a5371c844ca1fd81400cc6e6f3d5875f7994a73c675575d555118c02",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/representation.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/representation.py",
+      "source_sha256": "2a920af6f4e9dfccc9dcb120e59b4ba56b9a286297b26a663130ab265d6fce4d",
+      "packaged_sha256": "01c3eb7b4ed47630ec01a5fe3a3c2540b758fcae0fd037c5179fed011baffaf0",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/run.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/run.py",
+      "source_sha256": "cf5ad56c308e9afc5f0dda63e54fafa14ff86b7638edea88a4a717c1b7e15757",
+      "packaged_sha256": "18f981453891353339f14450e097895b9464a7d861d2a27d0fabf9d7f6f3019b",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/supplement_results.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/supplement_results.py",
+      "source_sha256": "eb6ab801093bdf096f64c998c87c57435c7cf57fd5eb545265633936e5c3c563",
+      "packaged_sha256": "3534460befe99a16d5be75bc0d59290fcae7b4787565df25d29b8c670e97720d",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/uncertain_bits.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/uncertain_bits.py",
+      "source_sha256": "5f7d46e74dcdad99d71dd8e83b896be57ba6d7e28e1e9da36658fc682cdb7f09",
+      "packaged_sha256": "b26f55acae628147f63c2b4b604e56b031fa8c402a4f06c567af260383018d0a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/physics/mechanics.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/physics/mechanics.py",
+      "source_sha256": "237d18718a06114eb04f360a2cfd7e902e45dcd6f6c25e7f44c0632586a51473",
+      "packaged_sha256": "3dbc4e4c0bdde1879d875f6ccaf0f6a8271cd33e61b537a42e8c4382a83c8bed",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/physics/shared.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/physics/shared.py",
+      "source_sha256": "058567443608ef8881f9e008f759f784b423f6eb47742c5f4564671c802fbbf8",
+      "packaged_sha256": "3dc8a808811e7af3614bd75251d5fed0d55c9f708d9142f31b1eabaaf31602f6",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/panels.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/panels.py",
+      "source_sha256": "89260f6a0ae0342f5ae17928947c4a045be1139b4bdc2f2e264ac3dda3736f6d",
+      "packaged_sha256": "89260f6a0ae0342f5ae17928947c4a045be1139b4bdc2f2e264ac3dda3736f6d",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/planar_population/experiment.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/planar_population/experiment.py",
+      "source_sha256": "32f1f75ac9647d097b43ecd16f65127a99fa93b59feacfc6c5bc649afc3b00b0",
+      "packaged_sha256": "32f1f75ac9647d097b43ecd16f65127a99fa93b59feacfc6c5bc649afc3b00b0",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/analyze.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/analyze.py",
+      "source_sha256": "c45cb27d00aa785d14c935ad593d9a0cb8dbe1c359b9c55a90eb5ad4ad9c4813",
+      "packaged_sha256": "c45cb27d00aa785d14c935ad593d9a0cb8dbe1c359b9c55a90eb5ad4ad9c4813",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/exact_fit.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/exact_fit.py",
+      "source_sha256": "08f21cae874a0df8b2509c4810f1b2276f466bf257d87dc380f99d85b5d25fb3",
+      "packaged_sha256": "08f21cae874a0df8b2509c4810f1b2276f466bf257d87dc380f99d85b5d25fb3",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/fit.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/fit.py",
+      "source_sha256": "34af29a190fc690984967d3f77515dca099b6fff31952e1c3fa9dd5ab0bf75f4",
+      "packaged_sha256": "34af29a190fc690984967d3f77515dca099b6fff31952e1c3fa9dd5ab0bf75f4",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/freeze.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/freeze.py",
+      "source_sha256": "ff19c6669287f9fc6bec8add8a4fa816b09408539f0e2d2b714d6a4be17ebc3a",
+      "packaged_sha256": "ff19c6669287f9fc6bec8add8a4fa816b09408539f0e2d2b714d6a4be17ebc3a",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/score.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/score.py",
+      "source_sha256": "5de25f50d64d7914da93e13a6d5ef86ffa6e20ff526b17d26f06542f5e89616b",
+      "packaged_sha256": "5de25f50d64d7914da93e13a6d5ef86ffa6e20ff526b17d26f06542f5e89616b",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/planar_practice.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/planar_practice.py",
+      "source_sha256": "c55421c60f7f3522482553e1fcb16247d0168ebcf5b5e765cf3c18a2102be4f8",
+      "packaged_sha256": "c55421c60f7f3522482553e1fcb16247d0168ebcf5b5e765cf3c18a2102be4f8",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/planar_sequence.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/planar_sequence.py",
+      "source_sha256": "59436edf9bdf432d4ddcdbd4ad50d30958c7a38aae4d35ee475f06d11f67a23c",
+      "packaged_sha256": "59436edf9bdf432d4ddcdbd4ad50d30958c7a38aae4d35ee475f06d11f67a23c",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/prediction_candidates.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/prediction_candidates.py",
+      "source_sha256": "8278cb113384fca187222cb9686be4ef63a48f7c03c5df0954b4499c3fa2142c",
+      "packaged_sha256": "36d1551c91ee7a7f2c082a59e5ca788daff399be3d82b89d80527df1123305ab",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/prediction_confirm.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/prediction_confirm.py",
+      "source_sha256": "34477c15e86d289b801ee71894cf7d30fea93c1853958a634d1259de9bd3b6b2",
+      "packaged_sha256": "1f5fa81849d9b8226cd1bd6d6cb8711da81f3ba6b31c21f123d2684d8490f229",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/prediction_diagnosis.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/prediction_diagnosis.py",
+      "source_sha256": "0485c1e1e25464c7a5b8ef0f5cd3df7e648215cad744547998002930f769650d",
+      "packaged_sha256": "0aadbe4025f66ad3c6672d40beae72fa5e7ee09ac0023d53621ddb5f540e0262",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/prediction_models.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/prediction_models.py",
+      "source_sha256": "81de0989fe64df3b44052cc67f0a2856d4718b1402aef000960be561a1550075",
+      "packaged_sha256": "43fb2efbcdf8ddbff768166a8b22c1543d0c862dda29c5c95ef0e449219e434d",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/sequence_reach.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/sequence_reach.py",
+      "source_sha256": "980e2e11a8c2ad50a9859523b04d10a637298954ea353f81b3f86eddc49f6857",
+      "packaged_sha256": "980e2e11a8c2ad50a9859523b04d10a637298954ea353f81b3f86eddc49f6857",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/structural_generalization/whole_sequence.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/whole_sequence.py",
+      "source_sha256": "02e07c4e0e422f2cec2c5a18828e4f202252e2ca6bd064b86938b3e6151fdb92",
+      "packaged_sha256": "02e07c4e0e422f2cec2c5a18828e4f202252e2ca6bd064b86938b3e6151fdb92",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "experiments/action_map_transfer/PROTOCOL.md",
+      "source_checkout": "active",
+      "source": "experiments/action_map_transfer/PROTOCOL.md",
+      "source_sha256": "a14f0605a1ae3b30b6d7192045cebedf60ba6da503ec8cfabb061fe54217b223",
+      "packaged_sha256": "a14f0605a1ae3b30b6d7192045cebedf60ba6da503ec8cfabb061fe54217b223",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/reach3d_reliability/PROTOCOL.md",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/PROTOCOL.md",
+      "source_sha256": "4f5ab07a12b1c2ea603ad02890612264243a0d353a18c3d12ddefc0a3ecadc7a",
+      "packaged_sha256": "4f5ab07a12b1c2ea603ad02890612264243a0d353a18c3d12ddefc0a3ecadc7a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/PROTOCOL.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/PROTOCOL.md",
+      "source_sha256": "aa974d346c8bc3aadab9e1e85baae7794799724c0e092d849ca169cefce1e54e",
+      "packaged_sha256": "aa974d346c8bc3aadab9e1e85baae7794799724c0e092d849ca169cefce1e54e",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/PREFREEZE.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/PREFREEZE.md",
+      "source_sha256": "649af844e287c4312cccb62e318fa805f68f3b976f755929d22df72dc3a0336c",
+      "packaged_sha256": "649af844e287c4312cccb62e318fa805f68f3b976f755929d22df72dc3a0336c",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/lock.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/lock.json",
+      "source_sha256": "e7a226e8226fd10c59596b47c7abb05841154757b35679997f2d97378797bd44",
+      "packaged_sha256": "e7a226e8226fd10c59596b47c7abb05841154757b35679997f2d97378797bd44",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/PROTOCOL.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/PROTOCOL.md",
+      "source_sha256": "257293b4ecdab426072b00fda17271e55210579adf126c25ebcd891ebf9d3ab3",
+      "packaged_sha256": "257293b4ecdab426072b00fda17271e55210579adf126c25ebcd891ebf9d3ab3",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/TRAINING_DIVERSITY.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/TRAINING_DIVERSITY.md",
+      "source_sha256": "e3feb044ba0f9597f7407c3b5666568be249ab72dcde03605d4e9708863a83c3",
+      "packaged_sha256": "e3feb044ba0f9597f7407c3b5666568be249ab72dcde03605d4e9708863a83c3",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/GP_MAPS.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/GP_MAPS.md",
+      "source_sha256": "49dd57ce69e7fd44b30b029a234b2292bc5c43e374821e3cffb63aa49553599a",
+      "packaged_sha256": "49dd57ce69e7fd44b30b029a234b2292bc5c43e374821e3cffb63aa49553599a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/MAPS.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/MAPS.md",
+      "source_sha256": "b19f34ca49ec72b96d5e7ce5fcaf725dd930f29e9d2e7fa9193d955a9085bff6",
+      "packaged_sha256": "b19f34ca49ec72b96d5e7ce5fcaf725dd930f29e9d2e7fa9193d955a9085bff6",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/MATCHED_COMPLEXITY.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/MATCHED_COMPLEXITY.md",
+      "source_sha256": "e06294dfcc07d7557b4455cc2b312a8af75bb5666ed4434adc56209bd20d2f95",
+      "packaged_sha256": "e06294dfcc07d7557b4455cc2b312a8af75bb5666ed4434adc56209bd20d2f95",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/UNKNOWN_SIGNS.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/UNKNOWN_SIGNS.md",
+      "source_sha256": "e14b6a9842b87b90fb8dd12d63ecdf56d312da51f6fd6608e3e7f55fbcb1fea5",
+      "packaged_sha256": "e14b6a9842b87b90fb8dd12d63ecdf56d312da51f6fd6608e3e7f55fbcb1fea5",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/FINAL.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/FINAL.md",
+      "source_sha256": "c489e9fce800eb7bcb86c98f0163760a96252d4a92219f84789e805a65a1d6e7",
+      "packaged_sha256": "c489e9fce800eb7bcb86c98f0163760a96252d4a92219f84789e805a65a1d6e7",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/final_registry.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/final_registry.json",
+      "source_sha256": "66bae114fd1d0b11c1e71b1bdc3ff3562322562a1e068c8fb90cf2d081be8fc6",
+      "packaged_sha256": "66bae114fd1d0b11c1e71b1bdc3ff3562322562a1e068c8fb90cf2d081be8fc6",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/REVIEW.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/REVIEW.md",
+      "source_sha256": "6a52e9a2dd1d6c8d39c586db019ef49ea3f83e3370896766965be28febe548ce",
+      "packaged_sha256": "6a52e9a2dd1d6c8d39c586db019ef49ea3f83e3370896766965be28febe548ce",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/TECHNICAL_NOTES.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/TECHNICAL_NOTES.md",
+      "source_sha256": "269fbc6eb20b575408235e7a15ffaa15f8a15f487b7770cf5701e9d41f8a27fe",
+      "packaged_sha256": "269fbc6eb20b575408235e7a15ffaa15f8a15f487b7770cf5701e9d41f8a27fe",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/NOVELTY_AUDIT.md",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/NOVELTY_AUDIT.md",
+      "source_sha256": "937d11e2297b8668ef27e5efe83515de18ee040ca95e692ddd8e087bdb4b0227",
+      "packaged_sha256": "937d11e2297b8668ef27e5efe83515de18ee040ca95e692ddd8e087bdb4b0227",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/action_map_transfer/screen.json",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/screen.json",
+      "source_sha256": "76bec1c884f5bb1d0749b6e77b6a163980e0952b423e0784eb27a90d18855911",
+      "packaged_sha256": "76bec1c884f5bb1d0749b6e77b6a163980e0952b423e0784eb27a90d18855911",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "experiments/reach3d_transfer/screen.json",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_transfer/screen.json",
+      "source_sha256": "67f4af3161c0d1abaa4928f799e2e348175565234de6796fd30ea2deb8c0b333",
+      "packaged_sha256": "67f4af3161c0d1abaa4928f799e2e348175565234de6796fd30ea2deb8c0b333",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/novel/final_supplement.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/final_supplement.json",
+      "source_sha256": "49bdebd8fe060ab678aeb129a523cbfabfc65fbb694d99157d666e1de9cd5fe8",
+      "packaged_sha256": "49bdebd8fe060ab678aeb129a523cbfabfc65fbb694d99157d666e1de9cd5fe8",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/novel/final_matched_complexity.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/final_matched_complexity.json",
+      "source_sha256": "6a63a70ec32bd8a6dca4df908e94d96cf36876e0ba08591fb25a63ecb5be219c",
+      "packaged_sha256": "6a63a70ec32bd8a6dca4df908e94d96cf36876e0ba08591fb25a63ecb5be219c",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/novel/final_novelty.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/final_novelty.json",
+      "source_sha256": "7625744de7dd8f3c3fd5e813da0c619b8f890e4093a782c0c45a796e82045429",
+      "packaged_sha256": "7625744de7dd8f3c3fd5e813da0c619b8f890e4093a782c0c45a796e82045429",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/mechanism/estimates_confirmation.json",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/mechanism/family_transfer/training_correspondence/estimates_confirmation.json",
+      "source_sha256": "62063e073fa615be61ca2231527b289433904656a0fdb7e1d5c282c5f4caf9cd",
+      "packaged_sha256": "62063e073fa615be61ca2231527b289433904656a0fdb7e1d5c282c5f4caf9cd",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/spatial/estimates.json",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/estimates.json",
+      "source_sha256": "7a7e31d564906ba914297195279e9c629b0edc89fc55d39412f05cd9c2947a8a",
+      "packaged_sha256": "7a7e31d564906ba914297195279e9c629b0edc89fc55d39412f05cd9c2947a8a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/planar/signed_transfer_cases.csv",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/signed_transfer_cases.csv",
+      "source_sha256": "611f72e77646ef2c32fe1ac75deee5f92746286a32d1d2243d6da0da2e75e321",
+      "packaged_sha256": "611f72e77646ef2c32fe1ac75deee5f92746286a32d1d2243d6da0da2e75e321",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/planar/seed_summary.csv",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/seed_summary.csv",
+      "source_sha256": "4721c61f53029891771352433d69d7e731a6facd2877835c8a7675f5b97f1135",
+      "packaged_sha256": "4721c61f53029891771352433d69d7e731a6facd2877835c8a7675f5b97f1135",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "results/planar/runs/r101/test.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/test.npz",
+      "source_sha256": "af587bf163313424653c73d518f231bdc873bae570538c99ae4b8dc1a0098fed",
+      "packaged_sha256": "e9c4cd3840208437a8490913d3369a6770e353426f58b2622dcfa4b823cf88db",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "truth": {
+          "shape": [
+            32,
+            32,
+            2
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/prediction_panel.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/prediction_panel.npz",
+      "source_sha256": "0c61c48a3a77d96d8f12f490fd43789a368a1ec7a6c793515ba514878858df3b",
+      "packaged_sha256": "0f874adeff3596bb9b73e94857d25664685bebaf0e9c5b9eb9542cfe13ff5113",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "x": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "strength_id": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "block": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "rest": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "trace": {
+          "shape": [
+            32,
+            9,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "probe": {
+          "shape": [
+            32,
+            8,
+            4
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "standard_truth": {
+          "shape": [
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/direct_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/direct_graph_supervised/results.npz",
+      "source_sha256": "78f1d1faf44f03597d7500bad4782f74d7c3cb33f0f2347038a3cc83c84a337a",
+      "packaged_sha256": "d007f07ffcf6f9ec29b795b94a05fe2cc6ed2ada4414c58a3609dfb2b4778fdf",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/reverse_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/reverse_graph_supervised/results.npz",
+      "source_sha256": "372f5b8ff28c31bba6260cc78c15a5a2c85eab336be657660f486c3fcbd17437",
+      "packaged_sha256": "c57084f7e82895f8362e63ad41926a2526ea578ef272fe08917f36df8eaaa1c5",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/positive_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/positive_graph_supervised/prediction_test.npz",
+      "source_sha256": "b155d86d7687471e3e081ba951499bda26917c7322e51ad07ab0277c8b945e77",
+      "packaged_sha256": "ff4b8a7c1d3eaa9c14304accf93c798424c3ff5c58f61bc9f579175ba114b12a",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/negative_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/negative_graph_supervised/prediction_test.npz",
+      "source_sha256": "90722409567d9fd7148f6a66fdae121a944f6128812c8de430da50255cb08b45",
+      "packaged_sha256": "16349d819859f9433b1949150552890d5108acb91cd219bc97d80a30d00dbb03",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/direct_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/direct_map_supervised/results.npz",
+      "source_sha256": "4f91c0ee3452fb6fb7b75a90a425b4ab93a7a25670b4162482ee1e6e62a35756",
+      "packaged_sha256": "e58a01240738faed5e858f1aa7f1c5591da92c58b390252fecae9177e49edfae",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/reverse_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/reverse_map_supervised/results.npz",
+      "source_sha256": "9f7c073336e2525e0e3a568b647b4a1fd976cb4f01fdb5125bb65441948fd04c",
+      "packaged_sha256": "68a73471968b7ae724e57067fea369a9d7dc032094ddeb0f724e2a1d5931818a",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/positive_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/positive_map_supervised/prediction_test.npz",
+      "source_sha256": "9707bc1a8eea6085d7590166f3b69a36e62cf20b3551300b5daf6ad2151ff71e",
+      "packaged_sha256": "53ac8324a068f04806a99fbe426746077e8d14234c2426c3f5f0bdeb7e20edc1",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/negative_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/negative_map_supervised/prediction_test.npz",
+      "source_sha256": "512bfbc4daaca1bc99df20e7cefb786b5c8bb18dbb48bd3b54c82ebcadc23f5f",
+      "packaged_sha256": "d4e52b96cfdf073ff30633354b15c3a1bc10811c973a690992d3566fa0cefdf1",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/direct_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/direct_graph_grbal/results.npz",
+      "source_sha256": "15fb0b517ab3b803fe85edd4689438cd8f88ecc0fc8733f4d4c18f19d5887de0",
+      "packaged_sha256": "7b86af738a561d39779d530b4095b6c56868f08bf758cd93dd47e4e398f7fa5f",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/reverse_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/reverse_graph_grbal/results.npz",
+      "source_sha256": "3845bf04990c70413134cbc2771e4e3829d20a56804bc7e3effbb3ef73f283f1",
+      "packaged_sha256": "b73fd0bcfba479512efe92e5d51ba17d5d5bcf08fe0dee1fd88edb9077f0f553",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/positive_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/positive_graph_grbal/prediction_test.npz",
+      "source_sha256": "22962034d714a88827309b2578b7c9ca1b594d46c791ab4475f67b4d92ea1cb6",
+      "packaged_sha256": "74193e85e10523c86a4f400756c0bc0d68401abdd18559aec15d7d250dcc6b4e",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/negative_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/negative_graph_grbal/prediction_test.npz",
+      "source_sha256": "0445bc919b9fe7fcd0f9c5442ac43612b8cd4aff2665c65cbe56083d6771da17",
+      "packaged_sha256": "80de0d0f10a060caf78cb9222dc49ddd54e1effa4eb1cfc4ee44976be36ed1bd",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/direct_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/direct_map_grbal/results.npz",
+      "source_sha256": "c83879c19834c44f2aa11d75147def7f9909392f66ecf30cd2552430d366e374",
+      "packaged_sha256": "21bde38ea60c81921757c2bafb7d97f999ca140a85240d72c6519c295aa4507c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r101/reverse_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r101/reverse_map_grbal/results.npz",
+      "source_sha256": "7956fe4cae4c0854479d48af3387cd4ef6eb47a4c6c32053e4d7fff13e5853a4",
+      "packaged_sha256": "9dea3dc5506aa6a149f853f497f4442e4d62f4e55ad5cbb1fdb211f0064ec300",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/positive_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/positive_map_grbal/prediction_test.npz",
+      "source_sha256": "e965a37a576c00f99b45b0ad14dc2fb618dbd25354750af26335375906980dab",
+      "packaged_sha256": "0cfc6883807aaec32982b2ac098d73e7624819b771cedc6116b975614402ab88",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r101/negative_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r101/negative_map_grbal/prediction_test.npz",
+      "source_sha256": "33ea6f2cc198579cd749bb5ce33efacd84c1064a9e6742c660e2c3b160a291f4",
+      "packaged_sha256": "306652b59cc4eb5c61fd4afc6ed4391b1ed78923f5a22dbabac1e575f39a1887",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/test.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/test.npz",
+      "source_sha256": "140ced254a43ab20f4df0c910497ab8223c0c664380e23b3b955df33a18c534d",
+      "packaged_sha256": "28d3f292bf127077f623c471c01982837231bd75b348980ed2c570d9e1bd883f",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "truth": {
+          "shape": [
+            32,
+            32,
+            2
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/prediction_panel.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/prediction_panel.npz",
+      "source_sha256": "2a48a0c11478808cd5fd490127f5fbd28d3d872aa25c4986c230acaeb0659e79",
+      "packaged_sha256": "2e8e4fc17cbae7abe7107e816be3cbc2519010544454562d2de02c0f8a0b7c63",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "x": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "strength_id": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "block": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "rest": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "trace": {
+          "shape": [
+            32,
+            9,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "probe": {
+          "shape": [
+            32,
+            8,
+            4
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "standard_truth": {
+          "shape": [
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/direct_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/direct_graph_supervised/results.npz",
+      "source_sha256": "f2b24fe8d9d720874a6a8bbea58451ba1a544407c9450e9099436e8446e24624",
+      "packaged_sha256": "bdafa7b6f0cf672bc3c60cb8874522ebdf24d49e093223dc879fa1cbf3b12aab",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/reverse_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/reverse_graph_supervised/results.npz",
+      "source_sha256": "4e2706c0fe7b5258fac2c5e10fc8388ed5e7e4c59943c32e64e702e6bf0c66b2",
+      "packaged_sha256": "a929e74e66602794f0eb54e6aecd7f1f8d9bb3388188e2626485afc4c110115c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/positive_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/positive_graph_supervised/prediction_test.npz",
+      "source_sha256": "edcfdd15ff1bd665fede94de91c27edcf0447e30243fa9398aa640a2f28e159f",
+      "packaged_sha256": "6bc21ce12a8155f0460815c14101f1538be25d4f7dc1116a9e9716383d50873c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/negative_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/negative_graph_supervised/prediction_test.npz",
+      "source_sha256": "a2fbc98f4df2ab263a46efe9f63136148d03563052fdaeb26e9549d156717c8c",
+      "packaged_sha256": "f32ca33eb1412b4a590d71f4ddb84ef24f3a46736ef1a9e2903b2c55f03451e7",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/direct_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/direct_map_supervised/results.npz",
+      "source_sha256": "3ee89beeb3aaf6f478837b6f5b403a11e81425c84af13b4a4e42d4f45abfd9dc",
+      "packaged_sha256": "5f6ba44a0e3632d706e22486672714fd49fb63ea253b69513899bf61211a0efe",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/reverse_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/reverse_map_supervised/results.npz",
+      "source_sha256": "e276c00d59e78a04f8960d4815bab7caa726e72a89082cadfa1a1abfab3bbd8f",
+      "packaged_sha256": "fee720623192ba854607f3b96b08cca141fbc24b697e991fe23d14bdb09c1c07",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/positive_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/positive_map_supervised/prediction_test.npz",
+      "source_sha256": "fb0b6f0f7ae5f536d2e4600767bf6fc9d6aa7de02781abe36d8468d288305cca",
+      "packaged_sha256": "fa38e4fce4001854667a59b5edfb0d2e8d24e97d0ae8b322efc7626e512df311",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/negative_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/negative_map_supervised/prediction_test.npz",
+      "source_sha256": "e21088b89cb3d3c210c4f397554f20e5d681c6b9d408867412cabcfbb45affaa",
+      "packaged_sha256": "4f8f1f8c939499e8129c03f093812057b13418904dc2b7ae4b9c3eb30fd9e597",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/direct_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/direct_graph_grbal/results.npz",
+      "source_sha256": "fbe9c69fa1d322e07fab06588acf6c7d9332b45b632416c2619504dbb92a52d0",
+      "packaged_sha256": "94104d9e7deeb57a87dfcf026a6181b552a2a9c83fce09179a2bdfa8c4adf23c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/reverse_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/reverse_graph_grbal/results.npz",
+      "source_sha256": "d1809eabf56b3131442f5b9176117b473cbd850a1266ec01f18f033a60f0cc5c",
+      "packaged_sha256": "59af64ef6a9f342113e67815883a1b2bf2feeb20a895477918322c21a7c62611",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/positive_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/positive_graph_grbal/prediction_test.npz",
+      "source_sha256": "e635f7295284fd2ca793de68baab86074574e0306c37ae05c161743a550d966c",
+      "packaged_sha256": "0fec129a3e065b7c87440d311b2777f767e3de8ccb66f9db1c416c57e5501112",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/negative_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/negative_graph_grbal/prediction_test.npz",
+      "source_sha256": "c3accd345f5508073ffcef8f96be75f6258a882aa9dc278123a3a89ea286dfc0",
+      "packaged_sha256": "5976bf31f2a5df0d4e585ccc1ad78c9d63e210e1ea4ed34a8c0fdac1d216b9b6",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/direct_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/direct_map_grbal/results.npz",
+      "source_sha256": "a682092b74036efba79c4e02b5809919f20d5bc2b3860cbb0fbc8a9af0628f07",
+      "packaged_sha256": "e3edff1d08aa624a41654ec2115d494943e7532901d90385b3094bff039f23d2",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r202/reverse_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r202/reverse_map_grbal/results.npz",
+      "source_sha256": "fcdee6ba03b7a3ae9d00a2291427495c722fb044208c18d263d1e247198e8fe0",
+      "packaged_sha256": "adda0aabff5cae56155a8af452f29f4cca51fa237c458107ced9f77e852cb729",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/positive_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/positive_map_grbal/prediction_test.npz",
+      "source_sha256": "12e0b237f0082287a2b89358d03c1881e08a81c245a52a801d38b4cf0a05748a",
+      "packaged_sha256": "6c84d5d9c50fe6d4e5b2dea56466d98090737b83458aacc1c94ce9dad0376e9b",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r202/negative_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r202/negative_map_grbal/prediction_test.npz",
+      "source_sha256": "e4186760dd0190517a53817599be2dbf6f6c52a12ef728cc52fb2095c55b79bc",
+      "packaged_sha256": "f696ec6d49bb71ba7d41ad7d78ec8cfedb5d635dfa0c56f864ab554f78a38e65",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/test.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/test.npz",
+      "source_sha256": "f6f73d831b139dacabb4daf35a7164093fd79479dca7ed7e7bc0a2cfe4559603",
+      "packaged_sha256": "fd563c9c346660813e5e86a5e23b023ef6630bc3499556340691eb3eba112bf0",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "truth": {
+          "shape": [
+            32,
+            32,
+            2
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/prediction_panel.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/prediction_panel.npz",
+      "source_sha256": "1fc97e9418910a7e80c63c9bb8edbfce1bfe5376138b9f8aea22d494184e79e3",
+      "packaged_sha256": "32252d5c1c99fa0d7a755c5bfcd0574a938c27becd4007dfffba40e41fc7a053",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "x": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "strength_id": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "block": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "rest": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "trace": {
+          "shape": [
+            32,
+            9,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "probe": {
+          "shape": [
+            32,
+            8,
+            4
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "standard_truth": {
+          "shape": [
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/direct_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/direct_graph_supervised/results.npz",
+      "source_sha256": "cd0077b423dcec3936de589395f4c553e11f3d2f57cffce9feeaf1f9409299ed",
+      "packaged_sha256": "232ab586e7b55d3c5c285d1369e1bb0d7316c4ec0aec9cc8a1131b5420738dff",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/reverse_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/reverse_graph_supervised/results.npz",
+      "source_sha256": "eacfa4c94af42d1e0fd37d133eef8bdafef195a847fdf67eb42c7e04c0f2c936",
+      "packaged_sha256": "3183d88f7f8b56b373edc57927d0a24fd18ba2613eceb7f4922ce2f0fd6c08c8",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/positive_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/positive_graph_supervised/prediction_test.npz",
+      "source_sha256": "3d5755429c0ba4a61591e6150b167ea84e933a12652988d4ad9dac04bb2d5e87",
+      "packaged_sha256": "4559a84bfd7fc683f194024c7dbbe01c336df6eae8baef864bb69dcf04d2a012",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/negative_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/negative_graph_supervised/prediction_test.npz",
+      "source_sha256": "04afda079617c656ff30533f07e2c2bcb5eea7fe94ce85b98ffac1b81067cca1",
+      "packaged_sha256": "8333c21f632cb75e96d4b28b71c4803b3a8b67fe0e642ff65849c0522ce0abda",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/direct_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/direct_map_supervised/results.npz",
+      "source_sha256": "cac01dea4efc2668f2c7726c344d69fac4757b6d8f2a1ed5df1a427946373bfc",
+      "packaged_sha256": "2ba626c52cd2218f7045c194cdbde9186b65051fbb31c48f47a9f43def29bc24",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/reverse_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/reverse_map_supervised/results.npz",
+      "source_sha256": "8689ed30d492470d758b8df6ee8db2fe94a02eeffe0d3c9935d7e2179b2e2e3d",
+      "packaged_sha256": "13cc098f081fe70aa26ece91ce93f0a8e623c9ac026fbd435e0c6e5b144c3889",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/positive_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/positive_map_supervised/prediction_test.npz",
+      "source_sha256": "e345629ce7686275b1572d760f5c5658584da4eb6d0648de0cac53cbe3af1510",
+      "packaged_sha256": "ab8368fab0d874a47d9a7064c5288f711c6c8780059a1e9d54013fc7a61606dc",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/negative_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/negative_map_supervised/prediction_test.npz",
+      "source_sha256": "96a1a31cc99868c76b078ddd42c72cd6c0e86c0c1b917b3a24251d520207ff3f",
+      "packaged_sha256": "5f8d8f98e5cdb7ee241ef2048d15956a1da09ec13020a51c54c056af707f50a4",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/direct_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/direct_graph_grbal/results.npz",
+      "source_sha256": "0cc2d3e27da1e7988690a939c13aa0185ac3a052abecf24d4f556645f4727a80",
+      "packaged_sha256": "572522bc8f8126c84db7646be042bcf7e28c819b6dfb1c8ee960e944a7e2dbb7",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/reverse_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/reverse_graph_grbal/results.npz",
+      "source_sha256": "14ae67e13d064145a5ab6687abcc893256e8e4385d5362e70e5057d89d5d069e",
+      "packaged_sha256": "0dc422ca95e04e3520041e255f04dff14d09d3c6b1a274003ac25256bd8ac80f",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/positive_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/positive_graph_grbal/prediction_test.npz",
+      "source_sha256": "78264ab8cf3ff7a6002526ea76090cb6491634de6989818cbea480190e7b4ff6",
+      "packaged_sha256": "854fd1bd5fc8033ff0e06599135aafcbe337325a09f61b07c49efc9ba05bb33d",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/negative_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/negative_graph_grbal/prediction_test.npz",
+      "source_sha256": "26dde36f071b71baaeec686922e4fb3c3a6c1e81e851d32585285ee7064e5339",
+      "packaged_sha256": "064475875e6d948a08c3d815f8a7699d4d6412414b72b28982632daa6bb7452f",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/direct_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/direct_map_grbal/results.npz",
+      "source_sha256": "b46575030a6e74badc35380e71139c8106ad3d342d8921f6eec3c81798023311",
+      "packaged_sha256": "d4d88e82c9fbeaf5071803b13ccc6c67adbdf542416f5f402b5b45bdacc8efb6",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r303/reverse_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r303/reverse_map_grbal/results.npz",
+      "source_sha256": "ee8994045b3976137e9ea5e3eb1f2e315a90bde595256c5a71f41ae594729920",
+      "packaged_sha256": "4c23d42e586cdffaae87ca93552c00087f747e51f181829d1a8221f00bf06196",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/positive_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/positive_map_grbal/prediction_test.npz",
+      "source_sha256": "51f31d06c299496a54c0a6ecb6578c7387cde0f637606c8e4009f36eb516a927",
+      "packaged_sha256": "86eb6b0604399c0c1c5917227eb66ca28330bba9d0e6155100146380173888cd",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r303/negative_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r303/negative_map_grbal/prediction_test.npz",
+      "source_sha256": "b61d4e166da4b03c6906ca7b9605f1628496c3cf8cc024bfbb38dfc6ad726244",
+      "packaged_sha256": "21f34779a5a452dadedda93d06926d1db16884e92f3af11877c6150066eaf2c5",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/test.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/test.npz",
+      "source_sha256": "185933cfa6c9020e0f6c1174434ef1b6ceeeeeef2fcc105595daf80a90b625e0",
+      "packaged_sha256": "29d0896055fb42adc5e9204d4310084493124cb1c143ba0cbc758a0e95c86a11",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "truth": {
+          "shape": [
+            32,
+            32,
+            2
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/prediction_panel.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/prediction_panel.npz",
+      "source_sha256": "53954242bde38b436f3f35b8932878b13474136de0903c44f06a7827adefa202",
+      "packaged_sha256": "3a6ea8be4905d386f30da9df09ff1e6f41e9e212cb5b98ca7793d5d1463bae16",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "x": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "strength_id": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "block": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "rest": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "trace": {
+          "shape": [
+            32,
+            9,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "probe": {
+          "shape": [
+            32,
+            8,
+            4
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "standard_truth": {
+          "shape": [
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/direct_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/direct_graph_supervised/results.npz",
+      "source_sha256": "d822c47672e2d05cbff066309ef47805ed7ba743eb25b979c6820abaef611cb1",
+      "packaged_sha256": "d2197b794452dea9e507e1007d5299bf360a0aa67e774c7edbb2effbb217563b",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/reverse_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/reverse_graph_supervised/results.npz",
+      "source_sha256": "c5459c26527289ff8835250f70d40ab7e6d8e763136b4c0cb4450b2ae8b519b3",
+      "packaged_sha256": "e4d219e0e96f4860c0713539b20cd5105712c8785e7a0c3b9d4f00059a1410a8",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/positive_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/positive_graph_supervised/prediction_test.npz",
+      "source_sha256": "89459ca0a629c9de9d2a8b854043543ca954d2c0b312e15db2846ae9404a5acf",
+      "packaged_sha256": "7ac692acbc370704ffa29f18c88efa2522f07f12fdf7d5a7c1551a0e3f3d92b6",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/negative_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/negative_graph_supervised/prediction_test.npz",
+      "source_sha256": "ec01719053cc6f4e412341e4fae6dea44d8c90143d11b596fac679e533811cf3",
+      "packaged_sha256": "311aa2f8545a6e9f71d3cea2acb2199cb01b1bff8930f24d8b8655832863df50",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/direct_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/direct_map_supervised/results.npz",
+      "source_sha256": "ff22db6ddb098fa791ba0014206e563a72ce8e946579784f4fc6454e6b648676",
+      "packaged_sha256": "eb98853636302b04975402a14666d1e6f8fb871bd620d2217e154bb40cf52a7c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/reverse_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/reverse_map_supervised/results.npz",
+      "source_sha256": "023cb297290d81a7607dd587a20dec05702a789e70afaf58d163d94573a9c4c4",
+      "packaged_sha256": "0c3e6f9126cccaa4187d601e0954954a0c853b7b1d993b301406a58bda21d550",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/positive_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/positive_map_supervised/prediction_test.npz",
+      "source_sha256": "ee8fe26be011e239d21fd3dd238c96f3682d396c2c12de417790b4f081384968",
+      "packaged_sha256": "48e6695e5df46b5c1ca2608a996bfb690594dad8f43066938fb2022d5ae2836d",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/negative_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/negative_map_supervised/prediction_test.npz",
+      "source_sha256": "321a6a477d9e9873e419a378a684a9cd825ae4ce096beb666181ac441b3b91e4",
+      "packaged_sha256": "19eca8e0e045e5b86014e1d1dad45594b6d7da17bbfdc74434a891f56bc1aa9c",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/direct_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/direct_graph_grbal/results.npz",
+      "source_sha256": "68404f4cdb416c7abaf7b24ed9b56d7a469f6c57f547f130ebbe0aea9ad00267",
+      "packaged_sha256": "962fbf03a196de68319c31e12b7e02c7c30984f2cd603b9e2ab616bae8c18941",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/reverse_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/reverse_graph_grbal/results.npz",
+      "source_sha256": "0dd2480416a3d5e54d841823a97ce758c13fafb055fe6f83f610e2c33453f649",
+      "packaged_sha256": "2e8b1baa045cfcd58c753b8349d432a4203541bd0dfbc196a4328dcb260c9778",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/positive_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/positive_graph_grbal/prediction_test.npz",
+      "source_sha256": "90e805d59209b5fb6d9aa885a2bb3efbdb3572350b6f181e32167dc41db0e3fc",
+      "packaged_sha256": "341cad851098874a9ba78f2895af3486da4718e3573a1e5421ef8549b6b8e9a3",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/negative_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/negative_graph_grbal/prediction_test.npz",
+      "source_sha256": "1e77e1d4c552a06a70326fd8a7053427ee458388ed43036278e3bdec5c8d3195",
+      "packaged_sha256": "c8e587643765805659df60629f0fe998cfccc9492263d65054a179332ad42845",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/direct_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/direct_map_grbal/results.npz",
+      "source_sha256": "cee6f352533173f9d000788120413dba272e04c26390dd3be752e62294b689ea",
+      "packaged_sha256": "521e924949db18259e7a51c69849a7acee6e6c0e639b4fca9dbd1008776978b4",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r404/reverse_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r404/reverse_map_grbal/results.npz",
+      "source_sha256": "18c9b8dcb1c77ee9789218f305e23b8c9608409669cd3af4280d268091b7de1b",
+      "packaged_sha256": "c106cd5f89b8b7ead611e2104a7fc17b68f6ddd3fad43aa09e8d79bbe35e52df",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/positive_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/positive_map_grbal/prediction_test.npz",
+      "source_sha256": "50d4c7dc75d5c45cec46b57da5953296790b74a481feabd66314e935e98e4d07",
+      "packaged_sha256": "cba7aa578e72b7c76bfc6c182d2b9e6027094f50994c471b5791f8c03c5105f7",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r404/negative_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r404/negative_map_grbal/prediction_test.npz",
+      "source_sha256": "34b1b8455cc40abbc0b8b64ca9099f8353612464ac1a67a759bf7eae01365048",
+      "packaged_sha256": "c41cefb7b221dab11be3c38195d863594f8ed1c63dc784aff8f1d9447ded29bb",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/test.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/test.npz",
+      "source_sha256": "71b764de93d311fbc0a0c50a7183fdbb9cc09f7e6e640137252bdf986ab2cf34",
+      "packaged_sha256": "7d1433e13c4dde50579b99f9bc39a4306379bd33c5681616ccbe3debf4cd6f82",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "truth": {
+          "shape": [
+            32,
+            32,
+            2
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/prediction_panel.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/prediction_panel.npz",
+      "source_sha256": "8f42c551721c129094c00946199a5cdf91bb57d1f93401b8d12675fd5ef55842",
+      "packaged_sha256": "bea8dda730969e35841efb0f49db59dd78d38e6018760e8f0681c9d156cb414f",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "rule": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "x": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "strength_id": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "block": {
+          "shape": [
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "rest": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "trace": {
+          "shape": [
+            32,
+            9,
+            8
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "probe": {
+          "shape": [
+            32,
+            8,
+            4
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "standard_truth": {
+          "shape": [
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/direct_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/direct_graph_supervised/results.npz",
+      "source_sha256": "52267ef5149e2f37de1b97a1423b0fa1cd3f6b589c5e73510b222bbd8f4303a7",
+      "packaged_sha256": "8c8655b637363dc506bbcdc85be035337f15611bd1450eaacfe14c9f06b8cfc9",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/reverse_graph_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/reverse_graph_supervised/results.npz",
+      "source_sha256": "bc7a065566ce6adfbedf6968fb0d5674f3ee8a16c4cc03d972c80b9e661cd337",
+      "packaged_sha256": "7fbd58177a10325e1dac8bb50db702e7fdc000f459c06b01dae965d75b27aed2",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/positive_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/positive_graph_supervised/prediction_test.npz",
+      "source_sha256": "aa6203400be083937700cb8f3a5ce0c732d841205553142d35addb36b0a7e9c3",
+      "packaged_sha256": "1a15552ee4659e1a8f0a36ae6d632538a1490218bfd0441686741cd7d0ffdb71",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/negative_graph_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/negative_graph_supervised/prediction_test.npz",
+      "source_sha256": "c3e186553e61d220604245cf724580993310cf6b464d8226f0c82472cb7b5d42",
+      "packaged_sha256": "0f73cbf4ca692a502b1a04eef00d778cf7d72e9ea8c780241be1c87bf8055d48",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/direct_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/direct_map_supervised/results.npz",
+      "source_sha256": "379d7bdb7b25965e5d3e0cf073beddae7296a0f0ab8e84e61bdb41d17e40de28",
+      "packaged_sha256": "5ac8a153807d44fe53408d3ee9842ed202883026ba531bc7f29581c70f1f91b1",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/reverse_map_supervised/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/reverse_map_supervised/results.npz",
+      "source_sha256": "511630bc2cd9e18748f35209c01a1e959fcf2c43a9b8c91b3245f1db6fee6145",
+      "packaged_sha256": "38253f60bb50366bd0804cfc8afb68978478d809999091b3f298821dc0dd31c2",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/positive_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/positive_map_supervised/prediction_test.npz",
+      "source_sha256": "7fb87c21bceaf83d46a44acd860b65a59809f6185ca2b2dbe7b29d339e8e07d2",
+      "packaged_sha256": "5a642f09d5cff53d51c0a0e16acad38893e19de177f1f31f6bebd3b6af0e194d",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/negative_map_supervised/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/negative_map_supervised/prediction_test.npz",
+      "source_sha256": "c4332348c87279c0e4a1b1772e26adf9b5723cdd5fc2b25ab13b640e36b9db5e",
+      "packaged_sha256": "af186fbd96f1dfbe94ca93bec04388aefebe78b12166d0d2af98c80c05b5023e",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/direct_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/direct_graph_grbal/results.npz",
+      "source_sha256": "b696e3f7eca92930830a8201a4d080715463f116da28a63cb182dee96bf4b50b",
+      "packaged_sha256": "0fbedaaf73658d7f6a9f46b99d453a9b1055cbfac5a8fcf3d90578e8852e6b29",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/reverse_graph_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/reverse_graph_grbal/results.npz",
+      "source_sha256": "7eb2ee5de4340db597ec8958d4ba0a96970db67f5e9b30f6cc32c4777dffbd07",
+      "packaged_sha256": "b17b7d4db8964603d67ef97de6e46eaab02c7703e45ab6238b210c913019b04a",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/positive_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/positive_graph_grbal/prediction_test.npz",
+      "source_sha256": "033720b0aeae913bbdf844cb8de426357bae94c8e16d919ca1ddec9cb687612c",
+      "packaged_sha256": "10b1ccf1f2531f0f0334d3e55b655c68a3296b155a16f0839b9801089f379bad",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/negative_graph_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/negative_graph_grbal/prediction_test.npz",
+      "source_sha256": "cf98a38e107d55a34036fae1e4c81f5fca848d860e6d8df41e8f1a9688e1feff",
+      "packaged_sha256": "20f01caae8bf108f96a51f45ae4bb9c2e1511361480fb9570b38d2ab16a0de50",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/direct_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/direct_map_grbal/results.npz",
+      "source_sha256": "6d8ee872742dafa2babbe22f33c9cb3d250a14f38bb74aaa40ca041655345c21",
+      "packaged_sha256": "86f20057a161b552550f6b2798c0016c21f6889ad7c52e520b594e5356b2be42",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/planar/runs/r505/reverse_map_grbal/results.npz",
+      "source_checkout": "original_planar",
+      "source": "experiments/action_map_transfer/runs/r505/reverse_map_grbal/results.npz",
+      "source_sha256": "317006cfdb6071b398f807f0202a77bc7f1f4f538bf3e7c8b9f68b7afb268529",
+      "packaged_sha256": "eaa0c264ca35c7f3f978fdfbd49e5fe3a8445b4abc0ef04f7f62e717ceea5bca",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "first_pool": {
+          "shape": [
+            11,
+            32,
+            32,
+            2
+          ],
+          "dtype": "float32",
+          "selection": "slice(0, 11, None)"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/positive_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/positive_map_grbal/prediction_test.npz",
+      "source_sha256": "2c55fddea521be2594831c4a28e1196cb69962c69c2c383e8757d99db95b4d30",
+      "packaged_sha256": "ed451af4d6f02cfddecac2d3efea55850c1a65d9474049cad2449f70b3517c80",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/spatial/runs/r505/negative_map_grbal/prediction_test.npz",
+      "source_checkout": "active",
+      "source": "experiments/reach3d_reliability/runs/r505/negative_map_grbal/prediction_test.npz",
+      "source_sha256": "e1f89b17a28d5c83078fb4b8eb0680f98f6a3e113883450592c740f34c68db32",
+      "packaged_sha256": "1511baf3c063fcd00882e4a0537650b5b1506e7385dd053cbc8b6993d11587e0",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "standard_prediction": {
+          "shape": [
+            2,
+            32,
+            3
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/novel/runs/final/r353101/representation.npz",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/runs/final/r353101/representation.npz",
+      "source_sha256": "09d04876dd890751910f7ff93dabe4da4cac0b5a7095c3cfb9c9e3d0e1d13d2a",
+      "packaged_sha256": "e0b258a82b3299fec917f16d5b44cb15fb2be0635af82bf921cd76d0c0468fe8",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "meta_p": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "meta_r": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "meta_class": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "meta_xi": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "meta_yi": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "meta_levels": {
+          "shape": [
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        },
+        "target_levels": {
+          "shape": [
+            4,
+            32
+          ],
+          "dtype": "float64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "results/novel/complex_runs/final/r353101/histories.npz",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/graph_map_exploration/extended_study/novel_families/complex_runs/final/r353101/histories.npz",
+      "source_sha256": "98934f52613b920000a3fac557b444896e5556919e22a37caf91e7f049d0a496",
+      "packaged_sha256": "9ac2b2193755c2598a7cc63190bbd726b4b80e79aa3177720cb80269d93c00c3",
+      "transformation": "lossless field/axis subset; original numeric values and dtypes retained",
+      "arrays": {
+        "blocks": {
+          "shape": [
+            4
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        },
+        "target_index": {
+          "shape": [
+            8,
+            4,
+            32
+          ],
+          "dtype": "int64",
+          "selection": "None"
+        }
+      }
+    },
+    {
+      "destination": "figures/signed_transfer_2d_3d.py",
+      "source_checkout": "report_export",
+      "source": "export_signed_transfer_2d_3d.py",
+      "source_sha256": "cd0250789f08fe05793104cbadc6e601a05868dd820ee347a774295ff75e461b",
+      "packaged_sha256": "ca41a09806f017dffa6dc5e050bc24330f0fac50eb8ca01821c4b42a14dd3780",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "figures/adaptation_and_map.py",
+      "source_checkout": "report_export",
+      "source": "export_adaptation_and_map.py",
+      "source_sha256": "2f7afac38f8c14398bc985469803bdc5c80427a81f8e80a85832891d1768ead3",
+      "packaged_sha256": "95a3a00816794bda78e53945ace26641c782f180e8b40d8e11cf9ae8ae9aed38",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "figures/novel_family_relationships.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/report_figures/novel_family_relationships.py",
+      "source_sha256": "77787c04311bd82a48158f4bd5f4c56b47534ecbc5fc298cc6671d9bc11fe7d9",
+      "packaged_sha256": "e8fcef5654121a56d042c69a1a6d725cb4cd2b7e104640d24de9b55998605dbe",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "figures/curriculum_success.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/report_figures/curriculum_success.py",
+      "source_sha256": "bc532273c5959c92fb5bd4a0294fa345905f1e0dc7b374f5a41436b46183e6aa",
+      "packaged_sha256": "cc432bf2676974ef654efb1308650919198f05fa276499a88594fa85cc915813",
+      "transformation": "portable paths / presentation only"
+    },
+    {
+      "destination": "figures/sign_relationships.py",
+      "source_checkout": "active",
+      "source": "experiments/structural_generalization/report_figures/sign_relationships.py",
+      "source_sha256": "3ef88642df315107299f7dcb80d9e8588bdda0229e7d77b6c97bdd321fe4d50b",
+      "packaged_sha256": "c46e95736f7d4fa04be9371da289c6748a0caf7c0cf9164119548c9794925625",
+      "transformation": "portable paths / presentation only"
+    }
+  ]
+}

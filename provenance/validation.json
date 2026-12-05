@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "python": "3.11.18",
+  "environment": "Original CPU study environment; versions in original_environment.json",
+  "checks": {
+    "manifest_file_hashes": 179,
+    "python_syntax": "passed",
+    "isolated_scientific_entry_point_imports": 12,
+    "archived_cohort_counts_and_repeat_means": "passed",
+    "figure_exports": [
+      "structure_prediction",
+      "map_error",
+      "curriculum_success",
+      "attention_success_with_models",
+      "sign_relationships"
+    ],
+    "formats": [
+      "pdf",
+      "png",
+      "svg"
+    ],
+    "planar_summary_agreement_atol_mm": 2e-05,
+    "spatial_signed_estimate_agreement_atol_mm": 2e-05,
+    "manuscript_png_pixel_equality": {
+      "structure_prediction": true,
+      "map_error": true
+    },
+    "visual_inspection": [
+      "structure_prediction",
+      "map_error",
+      "attention_success_with_models",
+      "sign_relationships"
+    ],
+    "credential_pattern_scan": "no matches"
+  },
+  "not_validated": [
+    "fresh installation on another computer",
+    "new training",
+    "full historical retraining",
+    "independent statistical replication",
+    "complete archive restoration"
+  ],
+  "output_sha256": {
+    "attention_success_with_models.pdf": "47e8ca707f757a8bf7c295655f74b3d31bc542567c32838fdd04beacafe5b894",
+    "attention_success_with_models.png": "5f6180b54d838426a78850dc22070310e05a7175f29e9f308c661fbfb5e01c3b",
+    "attention_success_with_models.svg": "a3d737b155cfcec3851e5b5352f817f2d25e8341dd424386d06ca3c5875c9ca4",
+    "curriculum_success.pdf": "dff70e16292c9bd21e080de229244aae1680ad7a3b99ac81449bdce0c87a0ef6",
+    "curriculum_success.png": "89948177508cf9c4188e64d90fe0d52b415a3ca6a82cf46a2ac623238ed2f2e9",
+    "curriculum_success.svg": "09161e2a6c0ac36c320a03dcc810f6b661f59aa7aa5512e81605c228b3c40f4d",
+    "map_error.pdf": "d89324d67f348d7c3358ed40b332deb4fef2df98eb7319e8c4d530b1726eaed1",
+    "map_error.png": "641da4fe2aed8bac360e205588a33177b481292cc7fc7eceac33a887e31c1c72",
+    "map_error.svg": "15cb8797c2f18d6380a41a393950f0d6c725f300782ba403b8479c3899d574bf",
+    "sign_relationships.pdf": "9a0d1a76e3b63adbdcfeb7a69384a07992bd1d7b2e7b6f1d22817cf4ed38cc72",
+    "sign_relationships.png": "3e95c68cb10b4a69dfb026e51a2dd7e7e1942cab8d84ac1b83357acb85c85de8",
+    "sign_relationships.svg": "a55cbe4ac30991a833fd7a1e1fb110f7e404b25b79becbb860ef05aac26ee404",
+    "structure_prediction.pdf": "8818495dd145c851fd898edcd364df50f2e8a01d54b529292acabc8d682c321d",
+    "structure_prediction.png": "c7ebea723b39bfbb719cc93983458649bf7cfad79638a1d6cdac26395d34f9ad",
+    "structure_prediction.svg": "325a8e6a80a3cc541075547faf6f2cb46af14e05f733f3b79938ba4012f959ca"
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve exact source/result bytes used by provenance/manifest.json.
+* -text

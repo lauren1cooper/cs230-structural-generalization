@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-03T03:00:54.202632+00:00",
+  "files": {
+    "PROTOCOL.md": "aa974d346c8bc3aadab9e1e85baae7794799724c0e092d849ca169cefce1e54e",
+    "fit.py": "34af29a190fc690984967d3f77515dca099b6fff31952e1c3fa9dd5ab0bf75f4",
+    "exact_fit.py": "08f21cae874a0df8b2509c4810f1b2276f466bf257d87dc380f99d85b5d25fb3",
+    "score.py": "5de25f50d64d7914da93e13a6d5ef86ffa6e20ff526b17d26f06542f5e89616b",
+    "analyze.py": "c45cb27d00aa785d14c935ad593d9a0cb8dbe1c359b9c55a90eb5ad4ad9c4813",
+    "freeze.py": "ff19c6669287f9fc6bec8add8a4fa816b09408539f0e2d2b714d6a4be17ebc3a",
+    "PREFREEZE.md": "649af844e287c4312cccb62e318fa805f68f3b976f755929d22df72dc3a0336c",
+    "..\\..\\..\\..\\action_map_transfer\\learner.py": "314491a2b7596d3dd6070ecc8af981e11d7b5d7a94dd11ffbf9819912424c46f",
+    "..\\..\\..\\..\\interception_transfer\\reliability.py": "11e03d0b8be336b662d8e9dbcc3774183ecf3c95165b827abe950e451fc563d3",
+    "..\\..\\..\\..\\action_map_transfer\\study_data.py": "ad58f5a112539c9728f32c5b714827167de71d41009399135837e11c48568ebe",
+    "..\\planar_population\\experiment.py": "32f1f75ac9647d097b43ecd16f65127a99fa93b59feacfc6c5bc649afc3b00b0",
+    "..\\..\\..\\..\\physical_rule_screen\\worlds.py": "3e32321d246a2315a716b446603b9d28da190c72ffc35afc94ef6f84932b7f69",
+    "..\\..\\..\\planar_practice.py": "c55421c60f7f3522482553e1fcb16247d0168ebcf5b5e765cf3c18a2102be4f8",
+    "..\\..\\..\\planar_sequence.py": "59436edf9bdf432d4ddcdbd4ad50d30958c7a38aae4d35ee475f06d11f67a23c",
+    "..\\..\\..\\..\\action_map_planner\\evaluate.py": "7758d1c0585b63c52faa534b3af735e36ed5502f48ab4e1f3cdcc82e7db3a6dc",
+    "..\\..\\..\\..\\spatial_shear\\models.py": "e3521ffa26d258382a1296258cb5de46144b202d05fffb4ece064fdb675b7025",
+    "..\\..\\..\\..\\physical_rule_screen\\compare.py": "ba4301483a17dff68e6e2c8102b21adf4128fca6daa81a8150422a9c01ca1fe2",
+    "..\\..\\..\\..\\action_map_transfer\\evaluate_map.py": "7e69badfdb890eab9deb03c44c6c84a164d9cc8345dcf0e542fa03489b1d9bd9",
+    "..\\..\\..\\..\\brake_transfer_screen\\physics.py": "8496cafe7cdb386322fb6d999d6bf5bdc1065a87b5345db519b6179959d1fbe8",
+    "..\\..\\..\\..\\brake_transfer_screen\\screen.py": "308c4a809f31d89941ceb1142b3186377797a97e3c0eb98647d0dac0fc89ce7d",
+    "..\\..\\..\\..\\brake_ten_reach\\panel.py": "422dad469c4b14becaf955e4bcc1619a83de004d0bcd983061555eeaf1521b69",
+    "..\\..\\..\\..\\interception_transfer\\runs\\reliability\\screen.json": "76bec1c884f5bb1d0749b6e77b6a163980e0952b423e0784eb27a90d18855911"
+  },
+  "source": [
+    73263611,
+    73263612,
+    73263613,
+    73263614,
+    73263615,
+    73263616,
+    73263617,
+    73263618,
+    73263619,
+    73263620,
+    73263621,
+    73263622
+  ],
+  "target_namespace": 73263604,
+  "panels": {
+    "development": 1,
+    "confirmation": 8
+  },
+  "blocks": {
+    "development": 2,
+    "confirmation": 4
+  },
+  "pilot": "18bccfe32915f2002cd7a745c42916270e41f76206a1e3bf83bb032f84adf317",
+  "global_primary_CI": 0.975
+}

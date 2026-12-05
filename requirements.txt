@@ -1,0 +1,5 @@
+-r requirements-figures.txt
+scipy==1.17.1
+torch==2.15.0
+mujoco==3.3.3
+dm-control==1.0.31

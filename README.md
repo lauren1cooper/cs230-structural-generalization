@@ -1,4 +1,4 @@
-# Structural generalization in reaching arms
+# Structural generalization in physical simulations 
 
 Code and archived result reproduction accompanying Lauren Cooper's CS230 final report (December 2026).
 
